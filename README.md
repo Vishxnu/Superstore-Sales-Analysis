@@ -29,16 +29,8 @@
 
 <!-- Static screenshot -->
 <p align="center">
-  <img src=<img width="1266" height="607" alt="image" src="https://github.com/user-attachments/assets/831bf96d-89a5-414f-a916-b4b4ab5576f8" />
-" alt="Dashboard Preview" width="90%">
+  <img src="dashboard.png" alt="Dashboard" width="90%">
 </p>
-
-<!-- Animated GIF demo (optional) -->
-<p align="center">
-  <img src="dashboard_demo.gif" alt="Dashboard Demo" width="90%">
-</p>
-
-> Tip: If you don’t have a GIF yet, see **How to add animations** below.
 
 ---
 
@@ -72,8 +64,6 @@
 - **Discounts:** Net revenue down by ~₹322K due to high/blanket discounting  
 - **Seasonality:** Clear Q4 peaks each year (holiday demand)
 
-> Your exact numbers may vary depending on the filters applied in the dashboard.
-
 ---
 
 ## ✅ Recommendations
@@ -101,3 +91,9 @@
 
 ---
 
+---
+
+<p align="center">
+  💫 <b>If you liked this project, please consider giving it a ⭐ on GitHub!</b> 💫<br>
+  It helps others discover the project and keeps me motivated to share more work.
+</p>
