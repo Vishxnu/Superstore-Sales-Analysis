@@ -85,9 +85,9 @@
 
 ## 🧩 How to Use
 
-1. **Open** `Superstores Analysis_Vishnu Raj.xlsx`  
+1. **Open** `Superstores Analysis.xlsx`  
 2. Explore the **Dashboard** sheet (use slicers to filter by categories/segments/regions)  
-3. Review the **PPT** for a crisp summary of findings
+3. Review the **PPT/PDF** for a crisp summary of findings
 
 ---
 
