@@ -1,6 +1,12 @@
 <!-- Banner (optional). Replace with your own image in /assets -->
 <h1 align="center">🛒 Superstore Sales Analysis — Advanced Excel Project</h1>
 
+<!-- 🔹 Add an animated analytics GIF just below the title -->
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmRqa2hlcDJvbnRna3FzdHZ5M2duYnV3c3hpc2RybzdyczY3ZDU1cSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/UoLt6Tm8wlSnWGfSFs/giphy.gif" 
+       alt="Data Analytics Animation" width="45%">
+</p>
+
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License"></a>
   <img src="https://img.shields.io/badge/Excel-Advanced-1f6feb.svg" alt="Excel Advanced">
@@ -29,7 +35,7 @@
 
 <!-- Static screenshot -->
 <p align="center">
-  <img src="dashboard.png" alt="Dashboard" width="90%">
+  <img src="dashboard.png" alt="Dashboard" width="100%">
 </p>
 
 ---
@@ -91,7 +97,11 @@
 
 ---
 
----
+<!-- 🔹 Optional fun ending GIF -->
+<p align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2dnYmljNGZ5cjdybzN3Nmhwa2dzOTB2cXJ3dWxyb3I0bHNjN3IybSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/9Y5BbDSkSTiY8/giphy.gif" 
+       alt="Thank You Animation" width="50%">
+</p>
 
 <p align="center">
   💫 <b>If you liked this project, please consider giving it a ⭐ on GitHub!</b> 💫<br>
